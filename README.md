@@ -1,6 +1,4 @@
-# Mirror of @JunaidAhamed-7777
-
-This is a mirror of my main github account which will be used whenever my main becomes publically inaccesible. 
+## Secondary Account
 
 __Stalk me at:__  
 
